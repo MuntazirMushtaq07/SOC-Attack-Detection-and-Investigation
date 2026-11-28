@@ -63,9 +63,39 @@ A single SYN packet is normal TCP behaviour. The overall traffic pattern and its
 - Unusual packet frequency
 - Service slowdowns or availability issues
 
-## 5. Evidence
+## 5. Evidence and Wireshark Screenshots
 
-The Evidence folder contains my Wireshark screenshots documenting the packet inspection and traffic analysis.
+The following screenshots were collected during the practical Wireshark analysis. They show the network interface, ICMP traffic, TCP packets, SYN requests, endpoint information, and TCP conversation statistics.
+
+### E01 – Wireshark Interface
+![Wireshark Interface](Evidence/E01_Wireshark_Interface.png)
+
+### E02 – Normal Ping from CMD
+![Normal Ping](Evidence/E02_Normal_Ping_CMD.png)
+
+### E03 – ICMP Packets
+![ICMP Packets](Evidence/E03_ICMP_Packets.png)
+
+### E04 – ICMP Packet Details
+![ICMP Packet Details](Evidence/E04_ICMP_Packet_Details.png)
+
+### E05 – TCP Traffic
+![TCP Traffic](Evidence/E05_TCP_Traffic.png)
+
+### E06 – TCP SYN Packets
+![TCP SYN Packets](Evidence/E06_TCP_SYN_Packets.png)
+
+### E07 – TCP Conversations
+![TCP Conversations](Evidence/E07_TCP_Conversations.png)
+
+### E08 – IPv4 Endpoints
+![IPv4 Endpoints](Evidence/E08_IPv4_Endpoints.png)
+
+### E09 – TCP Conversations Analysis
+![TCP Conversations Analysis](Evidence/E09_TCP_Conversations_Analysis.png)
+
+### E10 – SYN Flood Traffic Comparison
+![SYN Flood Traffic](Evidence/Wireshark%20Traffic.png)
 
 ## 6. SOC Investigation Approach
 
