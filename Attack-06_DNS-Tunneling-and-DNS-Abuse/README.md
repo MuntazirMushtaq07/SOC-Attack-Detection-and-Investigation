@@ -82,6 +82,10 @@ The Evidence folder contains screenshots of:
 
 ## Evidence and Wireshark Screenshots
 
+## Evidence and Wireshark Screenshots
+
+## Evidence and Wireshark Screenshots
+
 ### 1. Wireshark Interface
 ![Wireshark Interface](Evidence/E01_Wireshark_Interface.png.png)
 
@@ -94,12 +98,11 @@ The Evidence folder contains screenshots of:
 ### 4. Simulated Suspicious DNS Queries
 ![Simulated Suspicious DNS](Evidence/E04_Simulated_Suspicious_DNS.png.png)
 
-### 5. Suspicious-Looking DNS Packet Details
+### 5. Suspicious DNS Packet Details
 ![Suspicious DNS Packet Details](Evidence/E05_Suspicious_DNS_Packet_Details.png.png)
 
 ### 6. DNS Response Analysis
 ![DNS Response Analysis](Evidence/E07_DNS_Response_Analysis.png.png)
-
 ## Indicators Worth Investigating
 
 During a real DNS tunneling investigation, a SOC analyst should look for:
