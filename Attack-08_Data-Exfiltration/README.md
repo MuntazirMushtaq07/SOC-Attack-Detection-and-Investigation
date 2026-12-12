@@ -4,6 +4,7 @@
 
 Data exfiltration is the unauthorized transfer of sensitive information from an organization's systems to an external destination.
 
+
 Attackers may steal confidential documents, employee information, credentials, financial records, or other business data after gaining access to a system.
 
 In this project, I studied how data exfiltration can happen and how a SOC Analyst can identify and investigate suspicious outbound data transfers.
