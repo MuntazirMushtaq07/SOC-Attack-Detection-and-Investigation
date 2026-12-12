@@ -80,12 +80,25 @@ I inspected:
 
 The Evidence folder contains screenshots of:
 
-- Wireshark interface and packet capture
-- Normal DNS traffic
-- Normal DNS packet details
-- Simulated suspicious-looking DNS queries
-- Suspicious-looking DNS packet details
-- DNS response analysis
+## Evidence and Wireshark Screenshots
+
+### 1. Wireshark Interface
+![Wireshark Interface](Evidence/E01_Wireshark_Interface.png.png)
+
+### 2. Normal DNS Traffic
+![Normal DNS Traffic](Evidence/E02_Normal_DNS_Traffic.png.png)
+
+### 3. Normal DNS Packet Details
+![Normal DNS Packet Details](Evidence/E03_Normal_DNS_Packet_Details.png.png)
+
+### 4. Simulated Suspicious DNS Queries
+![Simulated Suspicious DNS](Evidence/E04_Simulated_Suspicious_DNS.png.png)
+
+### 5. Suspicious-Looking DNS Packet Details
+![Suspicious DNS Packet Details](Evidence/E05_Suspicious_DNS_Packet_Details.png.png)
+
+### 6. DNS Response Analysis
+![DNS Response Analysis](Evidence/E07_DNS_Response_Analysis.png.png)
 
 ## Indicators Worth Investigating
 
