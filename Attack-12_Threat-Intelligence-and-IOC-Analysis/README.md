@@ -29,6 +29,7 @@ The goal was to understand IOC enrichment, interpret threat intelligence results
 
 ### 1. VirusTotal – Domain Lookup
 
+![VirusTotal Domain Analysis](Evidence/E01_VirusTotal_Example-Domain-Analysis.png)
 I searched for `example.com` on VirusTotal.
 
 **Observed results:**
@@ -41,6 +42,7 @@ I searched for `example.com` on VirusTotal.
 
 ### 2. AbuseIPDB – IP Lookup
 
+![AbuseIPDB IP Lookup](Evidence/E02_AbuseIPDB_Reserved-IP-Lookup.png)
 I searched for `192.0.2.1` on AbuseIPDB.
 
 This IP belongs to a reserved documentation range.
@@ -54,6 +56,7 @@ This IP belongs to a reserved documentation range.
 
 ### 3. URLhaus – URL Search
 
+![URLhaus Search Results](Evidence/E03_URLhaus_Search-Results.png)
 I searched for `example.com` on URLhaus.
 
 The search displayed matching URL records with different statuses and tags.
